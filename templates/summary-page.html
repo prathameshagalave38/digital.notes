@@ -1,0 +1,13 @@
+<section class="summary-box">
+  <h2 class="section-heading" style="margin-top: 0;">Chapter Summary &amp; Quick Revision</h2>
+  {% if summary %}
+    <p>{{ summary | safe }}</p>
+  {% endif %}
+  {% if quick_revision %}
+    <ul>
+      {% for item in quick_revision %}
+        <li>{{ item | safe }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</section>

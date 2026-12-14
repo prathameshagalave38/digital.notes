@@ -1,0 +1,27 @@
+{
+  "max_highlight_ratio": 0.15,
+  "max_colors_per_paragraph": 1,
+  "rules": {
+    "bold": {
+      "purpose": "Important technical terminology, key concepts, formula names, process names",
+      "css_class": "hl-bold"
+    },
+    "underline": {
+      "purpose": "Meaningful key phrases inside definitions, core principles, formula conditions",
+      "css_class": "hl-underline",
+      "never_underline_entire_paragraphs": true
+    },
+    "yellow": {
+      "purpose": "Exam-important statements, must-remember facts, verified high-yield conclusions",
+      "css_class": "hl-yellow"
+    },
+    "blue": {
+      "purpose": "Important concepts, technical relationships, conceptual distinctions",
+      "css_class": "hl-blue"
+    },
+    "red": {
+      "purpose": "Common mistakes, warnings, critical conditions, exceptions",
+      "css_class": "hl-red"
+    }
+  }
+}

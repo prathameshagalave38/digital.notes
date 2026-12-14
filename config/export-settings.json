@@ -1,0 +1,18 @@
+{
+  "png": {
+    "dpi": 300,
+    "color_space": "RGB",
+    "filename_pattern": "{slug}_page_{page:02d}.png"
+  },
+  "pdf": {
+    "page_size": "A4",
+    "print_background": true,
+    "filename_pattern": "{slug}.pdf"
+  },
+  "preview": {
+    "enabled": true,
+    "max_pages_in_grid": 4,
+    "filename_pattern": "{slug}_preview.png"
+  },
+  "overwrite_default": false
+}

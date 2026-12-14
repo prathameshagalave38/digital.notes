@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NotesDocument",
+  "type": "object",
+  "required": ["metadata", "sections"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["subject_name", "unit_title"],
+      "properties": {
+        "board_or_university": {"type": "string"},
+        "branch": {"type": "string"},
+        "academic_year": {"type": "string"},
+        "semester": {"type": "string"},
+        "course_code": {"type": "string"},
+        "subject_name": {"type": "string"},
+        "unit_number": {"type": "string"},
+        "unit_title": {"type": "string"},
+        "topic": {"type": "string"},
+        "theme": {"type": "string", "enum": ["academic-classic", "smart-revision", "technical-engineering"]},
+        "is_demonstration": {"type": "boolean"}
+      }
+    },
+    "overview": {"type": "string"},
+    "learning_outcomes": {"type": "array", "items": {"type": "string"}},
+    "sections": {"type": "array"},
+    "exam_points": {"type": "array", "items": {"type": "string"}},
+    "quick_revision": {"type": "array", "items": {"type": "string"}},
+    "summary": {"type": "string"}
+  }
+}

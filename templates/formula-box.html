@@ -1,0 +1,12 @@
+<div class="formula-box">
+  {% if title %}<div class="formula-name">{{ title }}</div>{% endif %}
+  <div class="formula-expr">{{ formula_html | safe }}</div>
+  {% if variables_html %}<div class="formula-vars">{{ variables_html | safe }}</div>{% endif %}
+  {% if units or conditions %}
+  <div class="formula-meta">
+    {% if units %}<span><strong>Units:</strong> {{ units }}</span>{% endif %}
+    {% if conditions %}<span><strong>Conditions:</strong> {{ conditions }}</span>{% endif %}
+  </div>
+  {% endif %}
+  {% if example %}<div class="formula-example"><strong>Example:</strong> {{ example }}</div>{% endif %}
+</div>

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ContentBlock",
+  "type": "object",
+  "required": ["block_type"],
+  "properties": {
+    "block_type": {
+      "type": "string",
+      "enum": [
+        "section_heading",
+        "subheading",
+        "paragraph",
+        "bullet_list",
+        "numbered_list",
+        "definition_box",
+        "formula_box",
+        "exam_point_box",
+        "remember_box",
+        "warning_box",
+        "example_box",
+        "table",
+        "diagram",
+        "code_block",
+        "quick_revision",
+        "summary_box"
+      ]
+    },
+    "title": {"type": "string"},
+    "text": {"type": "string"},
+    "items": {"type": "array", "items": {"type": "string"}},
+    "headers": {"type": "array", "items": {"type": "string"}},
+    "rows": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}},
+    "formula": {"type": "string"},
+    "variables": {"type": "array", "items": {"type": "string"}},
+    "svg": {"type": "string"},
+    "provenance": {"type": "string", "enum": ["source", "explanation", "verified_exam", "inferred"]}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DesignSystem",
+  "type": "object",
+  "required": ["themes", "components"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "themes": {"type": "object"},
+    "components": {"type": "array", "items": {"type": "string"}}
+  }
+}

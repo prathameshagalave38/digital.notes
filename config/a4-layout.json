@@ -1,0 +1,29 @@
+{
+  "format": "A4",
+  "orientation": "portrait",
+  "width_mm": 210,
+  "height_mm": 297,
+  "dpi": 300,
+  "target_width_px": 2480,
+  "target_height_px": 3508,
+  "margins_mm": {
+    "top": 14,
+    "bottom": 15,
+    "left": 12,
+    "right": 12
+  },
+  "page_border": {
+    "enabled": true,
+    "width_pt": 0.9,
+    "padding_mm": {
+      "top": 6,
+      "bottom": 6,
+      "left": 7,
+      "right": 7
+    }
+  },
+  "header_enabled": true,
+  "footer_page_numbers": true,
+  "keep_headings_with_next": true,
+  "avoid_break_inside": ["table", "callout", "formula-box", "diagram-section", "example-box", "code-card", "output-card"]
+}

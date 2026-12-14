@@ -1,0 +1,5 @@
+<div class="diagram-section">
+  {{ svg_html | safe }}
+  {% if caption %}<div class="caption">{{ caption }}</div>{% endif %}
+  {% if explanation_html %}<div class="diagram-explanation">{{ explanation_html | safe }}</div>{% endif %}
+</div>

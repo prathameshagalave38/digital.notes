@@ -1,0 +1,52 @@
+<header class="document-header">
+  <div class="meta-kicker">
+    {% if metadata.institute_name %}{{ metadata.institute_name }} &bull; {% endif %}
+    {{ metadata.board_or_university or "Academic Study Notes" }}
+    {% if metadata.branch %} &bull; {{ metadata.branch }}{% endif %}
+  </div>
+  <h1 class="doc-main-title">{{ metadata.subject_name }}</h1>
+  {% if metadata.unit_title %}
+    <h1 class="unit-heading">
+      {% if metadata.unit_number %}Unit {{ metadata.unit_number }}: {% endif %}{{ metadata.unit_title }}
+    </h1>
+  {% endif %}
+  <div class="meta-grid">
+    {% if metadata.course_code %}<span><strong>Course Code:</strong> {{ metadata.course_code }}</span>{% endif %}
+    {% if metadata.academic_year %}<span><strong>Year:</strong> {{ metadata.academic_year }}</span>{% endif %}
+    {% if metadata.semester %}<span><strong>Semester:</strong> {{ metadata.semester }}</span>{% endif %}
+    {% if metadata.topic %}<span><strong>Topic:</strong> {{ metadata.topic }}</span>{% endif %}
+    <span><strong>Theme:</strong> {{ theme_label }}</span>
+  </div>
+  {% if metadata.is_demonstration %}
+    <div class="demo-badge">DEMONSTRATION OUTPUT &mdash; Synthetic Test Material (Not Official Academic Material)</div>
+  {% endif %}
+</header>
+
+{% if overview %}
+<section>
+  <h2 class="section-heading">Unit Overview</h2>
+  <p>{{ overview | safe }}</p>
+</section>
+{% endif %}
+
+{% if learning_outcomes %}
+<section>
+  <h2 class="section-heading">Learning Outcomes</h2>
+  <ol>
+    {% for lo in learning_outcomes %}
+      <li>{{ lo | safe }}</li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}
+
+{% if toc and toc|length >= 2 %}
+<section class="toc-box">
+  <div class="toc-title">Contents</div>
+  <ol class="toc-list">
+    {% for item in toc %}
+      <li>{{ item }}</li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}

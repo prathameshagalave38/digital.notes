@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PageLayout",
+  "type": "object",
+  "required": ["format", "orientation", "width_mm", "height_mm", "dpi", "margins_mm"],
+  "properties": {
+    "format": {"type": "string"},
+    "orientation": {"type": "string"},
+    "width_mm": {"type": "number"},
+    "height_mm": {"type": "number"},
+    "dpi": {"type": "integer"},
+    "margins_mm": {"type": "object"}
+  }
+}

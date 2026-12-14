@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ doc_title }}</title>
+  <style>
+    {{ css_bundle | safe }}
+  </style>
+</head>
+<body class="theme-{{ theme }} running-title-source" data-running-title="{{ running_title }}">
+  {% include "cover-page.html" %}
+  {% include "chapter-page.html" %}
+  {% if summary or quick_revision %}
+    {% include "summary-page.html" %}
+  {% endif %}
+</body>
+</html>

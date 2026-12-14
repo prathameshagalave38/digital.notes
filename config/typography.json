@@ -1,0 +1,29 @@
+{
+  "font_families": {
+    "sans": "'Inter', 'Segoe UI', 'Roboto', 'Source Sans 3', 'Noto Sans', Arial, sans-serif",
+    "mono": "'Consolas', 'JetBrains Mono', 'Courier New', monospace",
+    "math": "'Cambria Math', 'STIX Two Math', 'Times New Roman', serif"
+  },
+  "sizes_pt": {
+    "main_title": 25,
+    "unit_heading": 20.5,
+    "section_heading": 17,
+    "subheading": 13.5,
+    "body": 11,
+    "table_text": 10,
+    "caption": 9,
+    "page_number": 8.5
+  },
+  "line_heights": {
+    "heading": 1.25,
+    "body": 1.52,
+    "table": 1.4,
+    "code": 1.45
+  },
+  "weights": {
+    "regular": 400,
+    "medium": 500,
+    "semibold": 600,
+    "bold": 700
+  }
+}

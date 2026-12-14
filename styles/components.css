@@ -1,0 +1,343 @@
+.callout {
+  padding: 9pt 12pt;
+  margin: 10pt 0 12pt 0;
+  border-radius: 4pt;
+  border: 1px solid var(--border-color, #cbd5e1);
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.callout-title {
+  font-size: 10pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4pt;
+}
+
+.callout-definition {
+  background: var(--blue-bg, #eff6ff);
+  border-left: 4pt solid var(--blue-border, #1d4ed8);
+}
+.callout-definition .callout-title { color: var(--blue-border, #1d4ed8); }
+
+.callout-exam {
+  background: var(--yellow-bg, #fef3c7);
+  border-left: 4pt solid var(--yellow-border, #d97706);
+}
+.callout-exam .callout-title { color: #b45309; }
+
+.callout-remember {
+  background: var(--surface-neutral, #f8fafc);
+  border-left: 4pt solid var(--accent, #1d4ed8);
+}
+.callout-remember .callout-title { color: var(--heading-primary, #0f2942); }
+
+.callout-warning {
+  background: var(--red-bg, #fef2f2);
+  border-left: 4pt solid var(--red-border, #dc2626);
+}
+.callout-warning .callout-title { color: var(--red-border, #dc2626); }
+
+.callout-example {
+  background: var(--example-bg, #f0fdf4);
+  border-left: 4pt solid var(--example-border, #15803d);
+}
+.callout-example .callout-title { color: var(--example-border, #15803d); }
+
+.formula-box {
+  background: var(--formula-bg, #f8fafc);
+  border: 1px solid var(--border-color, #cbd5e1);
+  border-left: 4pt solid var(--formula-border, #334155);
+  border-radius: 4pt;
+  padding: 10pt 12pt;
+  margin: 10pt 0 12pt 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.formula-name {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--heading-primary, #0f2942);
+  margin-bottom: 4pt;
+}
+
+.formula-expr {
+  font-family: var(--font-math, 'Cambria Math', 'Times New Roman', serif);
+  font-size: 12.5pt;
+  font-weight: 600;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 3pt;
+  padding: 6pt 10pt;
+  margin: 4pt 0 6pt 0;
+  text-align: center;
+}
+
+.formula-vars {
+  font-size: 9.5pt;
+  color: var(--muted-text, #52606d);
+}
+
+table.academic-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10pt 0 14pt 0;
+  font-size: var(--size-table, 10pt);
+  line-height: var(--lh-table, 1.4);
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+table.academic-table thead {
+  display: table-header-group;
+}
+
+table.academic-table th {
+  background: var(--blue-bg, #eff6ff);
+  color: var(--heading-primary, #0f2942);
+  border: 1px solid var(--border-color, #cbd5e1);
+  padding: 6.5pt 8.5pt;
+  text-align: left;
+  font-weight: 700;
+}
+
+table.academic-table td {
+  border: 1px solid var(--border-color, #cbd5e1);
+  padding: 6pt 8.5pt;
+  vertical-align: top;
+}
+
+table.academic-table tbody tr:nth-child(even) {
+  background: var(--surface-neutral, #f8fafc);
+}
+
+.diagram-section {
+  margin: 12pt 0 14pt 0;
+  padding: 10pt;
+  border: 1px solid var(--border-color, #cbd5e1);
+  border-radius: 4pt;
+  background: #ffffff;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.diagram-section svg {
+  max-width: 100%;
+  height: auto;
+}
+
+pre.code-block {
+  font-family: var(--font-mono, 'Consolas', monospace);
+  font-size: 9.5pt;
+  line-height: var(--lh-code, 1.45);
+  background: var(--surface-neutral, #f8fafc);
+  border: 1px solid var(--border-color, #cbd5e1);
+  border-left: 3.5pt solid var(--accent, #1d4ed8);
+  border-radius: 4pt;
+  padding: 8pt 10pt;
+  margin: 8pt 0 10pt 0;
+  white-space: pre-wrap;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.summary-box {
+  background: var(--surface-neutral, #f8fafc);
+  border: 1.5pt solid var(--heading-secondary, #1e3a5f);
+  border-radius: 4pt;
+  padding: 10pt 12pt;
+  margin: 12pt 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+
+/* === Math Formula Engine === */
+.math-line {
+  margin: 4pt 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.math-svg {
+  vertical-align: middle;
+  max-width: 100%;
+  height: auto;
+}
+.math-matrix-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6pt;
+  margin: 4pt 0;
+}
+.math-matrix {
+  display: inline-block;
+  padding: 3pt 7pt;
+  vertical-align: middle;
+}
+.math-matrix-bmatrix,
+.math-matrix-pmatrix {
+  border-left: 1.6pt solid #0f172a;
+  border-right: 1.6pt solid #0f172a;
+  border-radius: 3pt;
+}
+.math-matrix-vmatrix {
+  border-left: 1.4pt solid #0f172a;
+  border-right: 1.4pt solid #0f172a;
+}
+.math-matrix table {
+  border-collapse: collapse;
+}
+.math-matrix td {
+  padding: 2pt 6pt;
+  text-align: center;
+}
+.formula-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12pt;
+  font-size: 9pt;
+  color: var(--muted-text, #52606d);
+  margin-top: 4pt;
+}
+.formula-example {
+  margin-top: 5pt;
+  padding-top: 4pt;
+  border-top: 1px dashed var(--border-color, #cbd5e1);
+  font-size: 9.5pt;
+  color: var(--body-text, #1f2933);
+}
+
+/* === Programming Notes Engine === */
+.code-card {
+  border: 1px solid var(--border-color, #cbd5e1);
+  border-left: 3.5pt solid var(--accent, #1d4ed8);
+  border-radius: 4pt;
+  background: var(--surface-neutral, #f8fafc);
+  margin: 8pt 0 10pt 0;
+  overflow: hidden;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.code-card-header {
+  background: #e2e8f0;
+  padding: 3.5pt 9pt;
+  border-bottom: 1px solid var(--border-color, #cbd5e1);
+  font-family: var(--font-sans, sans-serif);
+  font-size: 8.5pt;
+  font-weight: 700;
+  color: #0f2942;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.code-card-body {
+  font-family: var(--font-mono, 'Consolas', monospace);
+  font-size: 9pt;
+  line-height: 1.45;
+  padding: 7pt 9pt;
+  background: #ffffff;
+}
+.code-line {
+  display: flex;
+  align-items: baseline;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.code-ln {
+  display: inline-block;
+  min-width: 20pt;
+  padding-right: 8pt;
+  margin-right: 6pt;
+  text-align: right;
+  color: #94a3b8;
+  border-right: 1px solid #e2e8f0;
+  user-select: none;
+  flex-shrink: 0;
+}
+.code-src {
+  flex: 1;
+}
+.output-card {
+  border: 1px solid #cbd5e1;
+  border-left: 3.5pt solid #15803d;
+  border-radius: 4pt;
+  background: #f0fdf4;
+  margin: 6pt 0 10pt 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.output-card-header {
+  background: #dcfce7;
+  padding: 3pt 9pt;
+  font-size: 8.5pt;
+  font-weight: 700;
+  color: #166534;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.output-card-body {
+  margin: 0;
+  padding: 7pt 9pt;
+  font-family: var(--font-mono, 'Consolas', monospace);
+  font-size: 9pt;
+  line-height: 1.4;
+  color: #0f172a;
+  white-space: pre-wrap;
+}
+
+/* === MSBTE Mark-Wise Q&A Engine === */
+.msbte-qa-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10pt;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-left: 4pt solid #0f2942;
+  border-radius: 4pt;
+  padding: 6pt 10pt;
+  margin: 11pt 0 6pt 0;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+.msbte-qa-question {
+  font-size: 11pt;
+  font-weight: 700;
+  color: #0f2942;
+  flex: 1;
+}
+.msbte-qa-right {
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: #1d4ed8;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.msbte-badge-2m { color: #0284c7; }
+.msbte-badge-4m { color: #1d4ed8; }
+.msbte-badge-6m { color: #7c3aed; }
+
+/* === Diagram Explanation === */
+.diagram-explanation {
+  margin-top: 6pt;
+  padding-top: 5pt;
+  border-top: 1px solid #e2e8f0;
+  font-size: 9.5pt;
+  text-align: left;
+  color: var(--body-text, #1f2933);
+}
+
+.inline-math {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 1pt;
+}
+.inline-math svg {
+  height: 1.05em;
+  width: auto;
+  vertical-align: -0.15em;
+}

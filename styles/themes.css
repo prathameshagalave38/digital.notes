@@ -1,0 +1,275 @@
+body.theme-academic-classic {
+  --bg-color: #ffffff;
+  --heading-primary: #0f2942;
+  --heading-secondary: #1e3a5f;
+  --body-text: #1f2933;
+  --muted-text: #52606d;
+  --accent: #1d4ed8;
+  --border-color: #cbd5e1;
+  --surface-neutral: #f8fafc;
+  --yellow-bg: #fef3c7;
+  --yellow-border: #d97706;
+  --blue-bg: #eff6ff;
+  --blue-border: #1d4ed8;
+  --red-bg: #fef2f2;
+  --red-border: #dc2626;
+  --example-bg: #f0fdf4;
+  --example-border: #15803d;
+  --formula-bg: #f8fafc;
+  --formula-border: #334155;
+}
+
+body.theme-smart-revision {
+  --bg-color: #ffffff;
+  --heading-primary: #1e293b;
+  --heading-secondary: #1d4ed8;
+  --body-text: #111827;
+  --muted-text: #4b5563;
+  --accent: #2563eb;
+  --border-color: #cbd5e1;
+  --surface-neutral: #f8fafc;
+  --yellow-bg: #fef08a;
+  --yellow-border: #ca8a04;
+  --blue-bg: #dbeafe;
+  --blue-border: #1d4ed8;
+  --red-bg: #fee2e2;
+  --red-border: #b91c1c;
+  --example-bg: #ecfdf5;
+  --example-border: #059669;
+  --formula-bg: #f1f5f9;
+  --formula-border: #1e40af;
+}
+
+body.theme-technical-engineering {
+  --bg-color: #ffffff;
+  --heading-primary: #0f172a;
+  --heading-secondary: #0369a1;
+  --body-text: #1e293b;
+  --muted-text: #475569;
+  --accent: #0284c7;
+  --border-color: #cbd5e1;
+  --surface-neutral: #f8fafc;
+  --yellow-bg: #fef9c3;
+  --yellow-border: #ca8a04;
+  --blue-bg: #e0f2fe;
+  --blue-border: #0284c7;
+  --red-bg: #fef2f2;
+  --red-border: #dc2626;
+  --example-bg: #f0fdf4;
+  --example-border: #16a34a;
+  --formula-bg: #f8fafc;
+  --formula-border: #0f172a;
+}
+
+
+/* === Academy Publication Theme (Flat Classic Academic Textbook Layout) === */
+body.theme-academy-publication {
+  --bg-color: #ffffff;
+  --heading-primary: #000000;
+  --heading-secondary: #b91c1c;
+  --body-text: #111111;
+  --muted-text: #444444;
+  --accent: #b91c1c;
+  --border-color: #111111;
+  --surface-neutral: #ffffff;
+  font-family: 'Cambria', 'Georgia', 'Times New Roman', serif;
+  font-size: 10.5pt;
+  line-height: 1.46;
+}
+
+body.theme-academy-publication .document-header {
+  text-align: center;
+  border-bottom: 1pt solid #111111;
+  padding-bottom: 8pt;
+  margin-bottom: 12pt;
+}
+body.theme-academy-publication .meta-kicker {
+  color: #444444;
+  font-size: 8.5pt;
+  letter-spacing: 0.06em;
+  margin-bottom: 3pt;
+}
+body.theme-academy-publication h1.doc-main-title {
+  font-size: 18pt;
+  color: #b91c1c;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin-bottom: 3pt;
+}
+body.theme-academy-publication h1.unit-heading {
+  font-size: 14pt;
+  color: #b91c1c;
+  margin-bottom: 5pt;
+}
+body.theme-academy-publication .meta-grid {
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 2pt 0 0 0;
+  margin-top: 4pt;
+  gap: 4pt 14pt;
+  font-size: 9pt;
+}
+body.theme-academy-publication .demo-badge {
+  background: transparent;
+  border: 1px solid #999999;
+  color: #555555;
+  font-size: 8pt;
+  border-radius: 0;
+}
+
+body.theme-academy-publication .toc-box {
+  background: #ffffff;
+  border: 1px solid #111111;
+  border-left: 1px solid #111111;
+  border-radius: 0;
+  padding: 7pt 10pt;
+  margin: 10pt 0 12pt 0;
+}
+body.theme-academy-publication .toc-title {
+  color: #b91c1c;
+  font-size: 9.5pt;
+}
+body.theme-academy-publication .toc-list li {
+  color: #111111;
+  font-weight: 400;
+}
+
+body.theme-academy-publication h2.section-heading {
+  text-align: center;
+  font-size: 13.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #b91c1c;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin: 15pt 0 7pt 0;
+}
+body.theme-academy-publication h3.subheading {
+  font-size: 11.5pt;
+  font-weight: 700;
+  color: #000000;
+  margin: 11pt 0 4pt 0;
+}
+body.theme-academy-publication h3.subheading::before {
+  content: "➤ ";
+  color: #b91c1c;
+  font-size: 10pt;
+}
+
+/* Flat textbook callouts (no rounded colored cards) */
+body.theme-academy-publication .callout {
+  background: transparent;
+  border: none;
+  border-left: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 7pt 0 9pt 0;
+}
+body.theme-academy-publication .callout-title {
+  display: inline;
+  font-size: 10.5pt;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0;
+  color: #000000;
+  margin-right: 4pt;
+}
+body.theme-academy-publication .callout-title::after {
+  content: ":";
+}
+body.theme-academy-publication .callout > div:last-child {
+  display: inline;
+}
+body.theme-academy-publication .callout-warning .callout-title {
+  color: #b91c1c;
+}
+
+/* Clean flat MSBTE Q&A line with right-aligned marks/PYQ */
+body.theme-academy-publication .msbte-qa-header {
+  background: transparent;
+  border: none;
+  border-left: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 12pt 0 5pt 0;
+}
+body.theme-academy-publication .msbte-qa-question {
+  font-size: 10.8pt;
+  font-weight: 700;
+  color: #000000;
+}
+body.theme-academy-publication .msbte-qa-right {
+  font-size: 10pt;
+  font-weight: 700;
+  color: #000000;
+}
+
+/* Unboxed centered diagrams with Fig: caption */
+body.theme-academy-publication .diagram-section {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  padding: 4pt 0 6pt 0;
+  margin: 9pt 0 10pt 0;
+}
+body.theme-academy-publication .diagram-section .caption {
+  font-weight: 700;
+  color: #111111;
+  font-size: 9.5pt;
+  margin-top: 4pt;
+}
+body.theme-academy-publication .diagram-explanation {
+  border-top: none;
+  padding-top: 3pt;
+  font-size: 10pt;
+  color: #111111;
+}
+
+/* Crisp 1px black grid tables */
+body.theme-academy-publication table.academic-table th,
+body.theme-academy-publication table.academic-table td {
+  border: 1px solid #111111;
+  padding: 5pt 7pt;
+}
+body.theme-academy-publication table.academic-table th {
+  background: #ffffff;
+  color: #000000;
+  text-align: center;
+}
+body.theme-academy-publication table.academic-table tbody tr:nth-child(even) {
+  background: #ffffff;
+}
+
+/* Clean flat formula, code, and summary areas */
+body.theme-academy-publication .formula-box {
+  background: #ffffff;
+  border: 1px solid #94a3b8;
+  border-left: 2.5pt solid #111111;
+  border-radius: 0;
+  padding: 7pt 10pt;
+}
+body.theme-academy-publication .formula-expr {
+  border: none;
+  padding: 3pt 0;
+}
+body.theme-academy-publication .code-card,
+body.theme-academy-publication .output-card {
+  border-radius: 0;
+  border: 1px solid #94a3b8;
+  border-left: 2.5pt solid #111111;
+}
+body.theme-academy-publication .code-card-header,
+body.theme-academy-publication .output-card-header {
+  background: #f1f5f9;
+  color: #111111;
+  border-bottom: 1px solid #cbd5e1;
+}
+body.theme-academy-publication .output-card {
+  background: #ffffff;
+}
+body.theme-academy-publication .summary-box {
+  border: 1px solid #111111;
+  border-radius: 0;
+  background: #ffffff;
+}

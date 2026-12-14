@@ -1,0 +1,26 @@
+{
+  "project_name": "professional-digital-notes-engine",
+  "version": "1.0.0",
+  "default_theme": "academy-publication",
+  "default_language": "en",
+  "paths": {
+    "config_dir": "config",
+    "templates_dir": "templates",
+    "styles_dir": "styles",
+    "resources_dir": "resources",
+    "schemas_dir": "schemas",
+    "references_dir": "references",
+    "input_source_dir": "input/source-material",
+    "input_content_dir": "input/content",
+    "output_pdf": "output/pdf",
+    "output_png": "output/png",
+    "output_previews": "output/previews",
+    "output_reports": "output/reports",
+    "logs_dir": "logs"
+  },
+  "renderer": {
+    "engine": "chromium-html-pdf",
+    "math_engine": "mathml-katex-hybrid",
+    "diagram_engine": "svg-matplotlib"
+  }
+}

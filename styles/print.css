@@ -1,0 +1,11 @@
+/* Print & pagination flow rules (dynamic @page borders/headers/footers injected by academic_pdf_design_system.py) */
+
+h1, h2, h3, h4, .msbte-qa-header {
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.callout, .formula-box, .diagram-section, .code-card, .output-card, .summary-box, table.academic-table {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}

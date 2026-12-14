@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "themes": {
+    "academic-classic": {
+      "label": "Academic Classic",
+      "description": "Clean textbook appearance with white paper, navy headings, near-black body text, and subtle blue accents.",
+      "default": false
+    },
+    "smart-revision": {
+      "label": "Smart Revision",
+      "description": "Exam-focused revision layout with clear visual emphasis, yellow key-point highlights, and blue concept boxes.",
+      "default": false
+    },
+    "technical-engineering": {
+      "label": "Technical Engineering",
+      "description": "Structured engineering documentation with technical diagrams, code blocks, formula sections, and comparison tables.",
+      "default": false
+    },
+    "academy-publication": {
+      "label": "Academy Publication",
+      "description": "Classic academic serif textbook layout with 1pt black page borders, crimson unit banners, flat inline definitions, 1px black table grids, and 3-column footers.",
+      "default": true
+    }
+  },
+  "components": [
+    "unit-title",
+    "section-heading",
+    "subheading",
+    "definition-box",
+    "important-concept",
+    "exam-point",
+    "formula-box",
+    "example-box",
+    "warning-box",
+    "comparison-table",
+    "diagram-section",
+    "quick-revision",
+    "summary-box"
+  ]
+}
