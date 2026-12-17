@@ -1,0 +1,21 @@
+<div class="numerical-box">
+  <div class="numerical-title">{{ title }}</div>
+  {% if given_items %}
+  <div class="numerical-row"><strong>Given:</strong> {{ given_items | join("; ") }}</div>
+  {% endif %}
+  {% if to_find %}
+  <div class="numerical-row"><strong>To Find:</strong> {{ to_find }}</div>
+  {% endif %}
+  {% if formula_html %}
+  <div class="numerical-formula"><strong>Formula:</strong> {{ formula_html | safe }}</div>
+  {% endif %}
+  {% if substitution_html %}
+  <div class="numerical-row"><strong>Calculation:</strong><div class="numerical-steps">{{ substitution_html | safe }}</div></div>
+  {% endif %}
+  {% if result %}
+  <div class="numerical-result"><strong>Answer:</strong> {{ result }}{% if units %} <span class="numerical-unit">({{ units }})</span>{% endif %}</div>
+  {% endif %}
+  {% if check %}
+  <div class="numerical-check"><strong>Check:</strong> {{ check }}</div>
+  {% endif %}
+</div>

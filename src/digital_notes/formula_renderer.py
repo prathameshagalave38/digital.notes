@@ -72,7 +72,7 @@ def render_formula_html(
     example: str = "",
 ) -> str:
     tmpl = env.get_template("formula-box.html")
-    formula_html, used_svg = render_math_block(formula, fontsize=13.5)
+    formula_html, used_svg = render_math_block(formula, fontsize=15.5)
     if not used_svg and not formula_html:
         formula_html = format_math_expression(formula)
     vars_html = ""

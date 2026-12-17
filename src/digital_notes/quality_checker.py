@@ -10,9 +10,13 @@ import pymupdf
 from PIL import Image
 
 from .academic_diagram_engine import audit_diagram_coverage
+from .content_depth_engine import audit_content_depth_and_weightage
 from .math_formula_engine import validate_formula_expr
 from .msbte_answer_engine import audit_msbte_answer
+from .msbte_compliance_auditor import run_msbte_compliance_audit
+from .numerical_solver_engine import audit_numerical_blocks
 from .programming_notes_engine import audit_programming_blocks
+from .syllabus_pyq_verifier import verify_notes_against_syllabus_and_pyqs
 
 
 def check_document_quality(
@@ -21,6 +25,8 @@ def check_document_quality(
     highlight_stats: Dict[str, float],
     max_highlight_ratio: float = 0.15,
     doc: Optional[Any] = None,
+    syllabus_text: Optional[str] = None,
+    pyq_text: Optional[str] = None,
 ) -> Dict[str, Any]:
     warnings: List[str] = []
     errors: List[str] = []
@@ -88,6 +94,23 @@ def check_document_quality(
         warnings.extend(diag_audit["warnings"])
         engine_audits["diagrams"] = diag_audit
 
+        # 4. Numerical solver audit
+        num_audit = audit_numerical_blocks(blocks)
+        warnings.extend(num_audit["warnings"])
+        engine_audits["numericals"] = num_audit
+
+        # 5. Syllabus & PYQ coverage verification
+        if syllabus_text or pyq_text:
+            sp_audit = verify_notes_against_syllabus_and_pyqs(doc, syllabus_text=syllabus_text, pyq_text=pyq_text)
+            warnings.extend(sp_audit["warnings"])
+            engine_audits["syllabus_pyq"] = sp_audit
+
+        # 6. Weightage-driven content depth audit
+        unit_marks = int(getattr(getattr(doc, "metadata", None), "unit_marks", 0) or 0)
+        depth_audit = audit_content_depth_and_weightage(doc, unit_marks=unit_marks, syllabus_text=syllabus_text)
+        warnings.extend(depth_audit["warnings"])
+        engine_audits["content_depth"] = depth_audit
+
         # 4. MSBTE mark-wise answer audit
         qa_audits = []
         i = 0
@@ -132,6 +155,14 @@ def check_document_quality(
             else:
                 i += 1
         engine_audits["msbte_qa"] = qa_audits
+
+        # 7. Detailed 100-point MSBTE Compliance Audit
+        engine_audits["msbte_compliance_audit"] = run_msbte_compliance_audit(
+            doc=doc,
+            engine_audits=engine_audits,
+            highlight_ratio=hl_ratio,
+            pdf_errors=errors,
+        )
 
     return {
         "passed": len(errors) == 0 and page_count > 0,

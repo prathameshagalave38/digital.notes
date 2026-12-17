@@ -126,8 +126,37 @@ table.academic-table tbody tr:nth-child(even) {
 }
 
 .diagram-section svg {
+  width: 94%;
   max-width: 100%;
   height: auto;
+}
+
+.diagram-section img {
+  display: block;
+  width: auto;
+  max-width: 92%;
+  max-height: 410px;
+  height: auto;
+  margin: 4pt auto;
+  object-fit: contain;
+}
+
+h4.sub-subheading {
+  font-size: 11pt;
+  font-weight: 700;
+  color: var(--ink-primary, #1e293b);
+  margin: 10pt 0 4pt 0;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h5.minor-label {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--ink-secondary, #334155);
+  margin: 7pt 0 3pt 0;
+  page-break-after: avoid;
+  break-after: avoid;
 }
 
 pre.code-block {
@@ -337,7 +366,81 @@ pre.code-block {
   margin: 0 1pt;
 }
 .inline-math svg {
-  height: 1.05em;
+  height: 1.24em;
   width: auto;
-  vertical-align: -0.15em;
+  vertical-align: -0.22em;
+}
+
+/* === Numerical Solver, K-Map, & Survey Check === */
+.numerical-box {
+  border: 1px solid var(--border-color, #cbd5e1);
+  border-left: 2.5pt solid var(--accent, #1d4ed8);
+  padding: 7pt 10pt;
+  margin: 8pt 0 10pt 0;
+  background: var(--surface-neutral, #f8fafc);
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.numerical-title {
+  font-weight: 700;
+  font-size: 10.5pt;
+  color: var(--heading-primary, #0f2942);
+  margin-bottom: 4pt;
+}
+.numerical-row {
+  margin: 3pt 0;
+  font-size: 10pt;
+}
+.numerical-steps {
+  margin-left: 12pt;
+  font-family: var(--font-mono, monospace);
+  font-size: 9.2pt;
+}
+.numerical-formula {
+  margin: 4pt 0;
+}
+.numerical-result {
+  margin-top: 5pt;
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: var(--heading-primary, #0f2942);
+}
+.numerical-check {
+  margin-top: 3pt;
+  font-size: 9.2pt;
+  color: var(--muted-text, #52606d);
+}
+.kmap-wrap {
+  margin: 8pt 0 10pt 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.kmap-title {
+  font-weight: 700;
+  font-size: 10pt;
+  margin-bottom: 4pt;
+}
+table.kmap-table {
+  width: auto;
+  min-width: 240pt;
+  margin: 4pt 0;
+}
+table.kmap-table td {
+  text-align: center;
+  min-width: 34pt;
+  font-weight: 600;
+}
+td.kmap-one {
+  background: #fef3c7 !important;
+  font-weight: 700;
+}
+td.kmap-dc {
+  color: #64748b;
+}
+.survey-check {
+  margin-top: 4pt;
+  font-size: 9.5pt;
+  padding: 4pt 8pt;
+  border-left: 2.5pt solid #15803d;
+  background: #f0fdf4;
 }

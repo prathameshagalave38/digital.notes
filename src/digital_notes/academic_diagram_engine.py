@@ -24,7 +24,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 
-_MAX_SVG_WIDTH = 620
+_MAX_SVG_WIDTH = 680
 
 _DIAGRAM_TRIGGER_KEYWORDS = [
     "architecture",
@@ -363,8 +363,14 @@ def render_math_graph_svg(spec: Dict[str, Any]) -> str:
         plt.close(fig)
 
 
-def render_diagram_from_spec(spec: Dict[str, Any]) -> str:
-    """Dispatch diagram rendering based on spec['type'] (flowchart, architecture, tree, memory_layout, math_graph)."""
+def render_diagram_from_spec(spec: Dict[str, Any], theme: str = "academy-publication") -> str:
+    """Dispatch diagram rendering across core and multi-branch academic diagram types."""
+    from .branch_diagrams import dispatch_branch_diagram
+
+    branch_svg = dispatch_branch_diagram(spec, theme=theme)
+    if branch_svg is not None:
+        return branch_svg
+
     dtype = str(spec.get("type", "flowchart")).lower()
     title = str(spec.get("title", ""))
     if dtype in ("architecture", "layered", "block"):

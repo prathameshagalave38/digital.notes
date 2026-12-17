@@ -13,8 +13,9 @@ from .diagram_generator import render_diagram_from_spec
 from .formula_renderer import render_formula_html
 from .highlighting_engine import apply_semantic_formatting
 from .msbte_answer_engine import render_msbte_question_header_html
+from .numerical_solver_engine import render_numerical_html
 from .programming_notes_engine import render_code_block_html
-from .table_generator import render_table_html
+from .table_generator import render_kmap_html, render_survey_table_html, render_table_html
 
 
 def compose_blocks(
@@ -53,6 +54,10 @@ def compose_blocks(
             rendered.append(f'<h2 class="section-heading">{_fmt(blk.text)}</h2>')
         elif bt == "subheading":
             rendered.append(f'<h3 class="subheading">{_fmt(blk.text)}</h3>')
+        elif bt == "sub_subheading":
+            rendered.append(f'<h4 class="sub-subheading">{_fmt(blk.text)}</h4>')
+        elif bt == "minor_label":
+            rendered.append(f'<h5 class="minor-label">{_fmt(blk.text)}</h5>')
         elif bt == "paragraph":
             rendered.append(f"<p>{_fmt(blk.text)}</p>")
         elif bt == "bullet_list":
@@ -83,8 +88,15 @@ def compose_blocks(
             rendered.append(tmpl.render(box_class=cls, box_label=lbl, title=blk.title, body_html=_fmt(blk.text)))
         elif bt == "table":
             rendered.append(render_table_html(env, blk.headers, blk.rows))
+        elif bt == "kmap":
+            rendered.append(render_kmap_html(blk.diagram_spec or {}))
+        elif bt == "survey_table":
+            rendered.append(render_survey_table_html(env, blk.diagram_spec or {}))
+        elif bt == "numerical_box":
+            rendered.append(render_numerical_html(env, blk.diagram_spec or {}))
         elif bt == "diagram":
-            svg_html = blk.svg or (render_diagram_from_spec(blk.diagram_spec) if blk.diagram_spec else "")
+            theme = getattr(doc.metadata, "theme", "academy-publication")
+            svg_html = blk.svg or (render_diagram_from_spec(blk.diagram_spec, theme=theme) if blk.diagram_spec else "")
             tmpl = env.get_template("diagram-section.html")
             expl_html = _fmt(blk.explanation) if blk.explanation else ""
             rendered.append(tmpl.render(svg_html=svg_html, caption=blk.caption, explanation_html=expl_html))

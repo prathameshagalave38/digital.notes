@@ -4,12 +4,14 @@ from __future__ import annotations
 
 import json
 import re
+from pathlib import Path
 from typing import List
 
 from . import ContentBlock, DocumentMetadata, NotesDocument
 from .importance_detector import detect_callout_type
 from .math_formula_engine import parse_structured_formula_block
 from .msbte_answer_engine import parse_msbte_question_heading
+from .numerical_solver_engine import parse_numerical_block
 
 
 def _split_table_row(row_str: str) -> List[str]:
@@ -73,6 +75,19 @@ def structure_markdown_to_document(content: str, metadata: DocumentMetadata) -> 
                         example=fmeta["example"],
                     )
                 )
+            elif lang == "numerical":
+                spec = parse_numerical_block(body)
+                blocks.append(ContentBlock(block_type="numerical_box", title=spec.get("title", ""), diagram_spec=spec))
+            elif lang == "kmap":
+                try:
+                    blocks.append(ContentBlock(block_type="kmap", diagram_spec=json.loads(body)))
+                except Exception:
+                    blocks.append(ContentBlock(block_type="code_block", language="text", text=body))
+            elif lang in ("survey-table", "survey_table"):
+                try:
+                    blocks.append(ContentBlock(block_type="survey_table", diagram_spec=json.loads(body)))
+                except Exception:
+                    blocks.append(ContentBlock(block_type="code_block", language="text", text=body))
             elif lang == "diagram":
                 try:
                     spec = json.loads(body)
@@ -88,6 +103,22 @@ def structure_markdown_to_document(content: str, metadata: DocumentMetadata) -> 
                     blocks.append(ContentBlock(block_type="code_block", language="text", text=body))
             else:
                 blocks.append(ContentBlock(block_type="code_block", language=lang or "text", text=body))
+            continue
+
+        # Real / unbranded internet or local image ![caption](path)
+        m_img = re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", stripped)
+        if m_img:
+            cap, img_path = m_img.group(1).strip(), m_img.group(2).strip()
+            if not re.match(r"^(?:https?://|file://|data:)", img_path, re.I):
+                candidate = Path(img_path)
+                if not candidate.is_absolute():
+                    candidate = (Path.cwd() / candidate).resolve()
+                if candidate.exists():
+                    img_path = candidate.as_uri()
+            safe_cap = cap.replace('"', "&quot;")
+            img_tag = f'<img src="{img_path}" alt="{safe_cap}" />'
+            blocks.append(ContentBlock(block_type="diagram", svg=img_tag, caption=cap))
+            i += 1
             continue
 
         # Table
@@ -116,6 +147,14 @@ def structure_markdown_to_document(content: str, metadata: DocumentMetadata) -> 
             current_section = h_txt.lower()
             if current_section not in ("unit overview", "overview", "learning outcomes", "chapter summary", "summary", "quick revision"):
                 blocks.append(ContentBlock(block_type="section_heading", text=h_txt))
+            i += 1
+            continue
+        if stripped.startswith("#### "):
+            blocks.append(ContentBlock(block_type="sub_subheading", text=stripped[5:].strip()))
+            i += 1
+            continue
+        if stripped.startswith("##### "):
+            blocks.append(ContentBlock(block_type="minor_label", text=stripped[6:].strip()))
             i += 1
             continue
         if stripped.startswith("### "):

@@ -15,5 +15,5 @@ def generate_flowchart_svg(nodes: List[str], direction: str = "horizontal") -> s
     return render_flowchart_svg(nodes, direction=direction)
 
 
-def render_diagram_from_spec(spec: Dict[str, Any]) -> str:
-    return _render_diagram_from_spec(spec)
+def render_diagram_from_spec(spec: Dict[str, Any], theme: str = "academy-publication") -> str:
+    return _render_diagram_from_spec(spec, theme=theme)

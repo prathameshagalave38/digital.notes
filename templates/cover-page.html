@@ -14,8 +14,7 @@
     {% if metadata.course_code %}<span><strong>Course Code:</strong> {{ metadata.course_code }}</span>{% endif %}
     {% if metadata.academic_year %}<span><strong>Year:</strong> {{ metadata.academic_year }}</span>{% endif %}
     {% if metadata.semester %}<span><strong>Semester:</strong> {{ metadata.semester }}</span>{% endif %}
-    {% if metadata.topic %}<span><strong>Topic:</strong> {{ metadata.topic }}</span>{% endif %}
-    <span><strong>Theme:</strong> {{ theme_label }}</span>
+    {% if metadata.unit_marks %}<span><strong>Weightage:</strong> {{ metadata.unit_marks }} Marks</span>{% endif %}
   </div>
   {% if metadata.is_demonstration %}
     <div class="demo-badge">DEMONSTRATION OUTPUT &mdash; Synthetic Test Material (Not Official Academic Material)</div>

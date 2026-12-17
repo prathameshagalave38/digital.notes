@@ -14,21 +14,21 @@ from typing import Any, Dict, List, Optional, Tuple
 MARK_STANDARDS: Dict[int, Dict[str, Any]] = {
     2: {
         "label": "2 Marks",
-        "min_words": 18,
-        "min_points": 1,
-        "expected_depth": "Direct, accurate definition or explanation with 2 technical points or a brief example.",
+        "min_words": 36,
+        "min_points": 2,
+        "expected_depth": "Direct, accurate definition + 2-4 well-explained technical points and a brief example.",
     },
     4: {
         "label": "4 Marks",
-        "min_words": 65,
-        "min_points": 3,
-        "expected_depth": "Meaningful definition/intro + 3-5 explained points + example, syntax, formula, or small diagram.",
+        "min_words": 130,
+        "min_points": 5,
+        "expected_depth": "Detailed definition/intro + 4-6 thoroughly explained points + example, syntax, formula, or diagram.",
     },
     6: {
         "label": "6 Marks",
-        "min_words": 140,
-        "min_points": 5,
-        "expected_depth": "Introduction + 5-8 detailed points + working/steps + diagram/table/formula/example + conclusion.",
+        "min_words": 280,
+        "min_points": 8,
+        "expected_depth": "Comprehensive intro + 6-10 detailed points + step-by-step working + diagram/table/formula/example + advantages/applications + conclusion.",
     },
 }
 

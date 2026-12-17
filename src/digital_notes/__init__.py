@@ -65,6 +65,7 @@ class DocumentMetadata(BaseModel):
     subject_name: str
     unit_number: str = ""
     unit_title: str = ""
+    unit_marks: int = 0
     topic: str = ""
     theme: Literal["academic-classic", "smart-revision", "technical-engineering", "academy-publication"] = "academy-publication"
     is_demonstration: bool = False
@@ -74,6 +75,8 @@ class ContentBlock(BaseModel):
     block_type: Literal[
         "section_heading",
         "subheading",
+        "sub_subheading",
+        "minor_label",
         "paragraph",
         "bullet_list",
         "numbered_list",
@@ -86,6 +89,9 @@ class ContentBlock(BaseModel):
         "table",
         "diagram",
         "code_block",
+        "numerical_box",
+        "kmap",
+        "survey_table",
         "msbte_question",
         "quick_revision",
         "summary_box",

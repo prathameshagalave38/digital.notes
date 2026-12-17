@@ -68,7 +68,7 @@ def apply_semantic_formatting(
         expr = html.unescape(m.group(1)).strip()
         try:
             from .math_formula_engine import render_inline_math_expr
-            code_stash.append(render_inline_math_expr(expr, fontsize=10.5))
+            code_stash.append(render_inline_math_expr(expr, fontsize=11.5))
         except Exception:
             from .formula_renderer import format_math_expression
             code_stash.append(f'<span class="inline-math-fallback">{format_math_expression(expr)}</span>')

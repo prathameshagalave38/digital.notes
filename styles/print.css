@@ -9,3 +9,8 @@ h1, h2, h3, h4, .msbte-qa-header {
   page-break-inside: avoid;
   break-inside: avoid;
 }
+
+.chapter-content h2.section-heading {
+  page-break-before: always;
+  break-before: page;
+}

@@ -73,6 +73,8 @@ def normalize_to_latex(expr: str) -> str:
     # ASCII & LaTeX alias normalization for Matplotlib Mathtext
     s = s.replace(r"\implies", r"\Rightarrow ")
     s = s.replace(r"\iff", r"\Leftrightarrow ")
+    s = s.replace(r"\rightleftharpoons", r"\leftrightarrow ")
+    s = re.sub(r"\\xrightarrow\{([^}]*)\}", r"\\stackrel{\\mathrm{\1}}{\\longrightarrow}", s)
     s = s.replace(r"\qquad", r"\;\;")
     s = s.replace(r"\quad", r"\;")
     s = s.replace(r"\dots", r"\ldots")

@@ -1,5 +1,6 @@
 {
   "png": {
+    "enabled_by_default": false,
     "dpi": 300,
     "color_space": "RGB",
     "filename_pattern": "{slug}_page_{page:02d}.png"
@@ -10,7 +11,7 @@
     "filename_pattern": "{slug}.pdf"
   },
   "preview": {
-    "enabled": true,
+    "enabled": false,
     "max_pages_in_grid": 4,
     "filename_pattern": "{slug}_preview.png"
   },
