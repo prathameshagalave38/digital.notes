@@ -61,12 +61,12 @@ All paths below are relative to the skill root (`D:\AI-Skills\professional-digit
 - Distinguish verified PYQs from practice questions; never fabricate official MSBTE marking schemes.
 
 ### 4. Intelligent Academic Diagram & Real Internet Image Engine (`academic_diagram_engine`)
-- **Mandatory Real, Clean, Unbranded Internet Diagrams (`![caption](path)`):**
-  1. **NEVER use AI-generated or synthetic block diagrams when real educational diagrams/flowcharts/photos exist.** Search the internet / open technical repositories (e.g., Wikimedia Commons, public engineering textbooks) for **authentic diagrams, flowcharts, schematics, and industrial photos** for every topic that benefits from visual explanation.
-  2. **Strict No-Watermark, No-Logo & No-Brand-Name Policy:** NEVER use any image that contains a website watermark, stock-photo overlay, channel/academy logo, or third-party brand name. Visually inspect every downloaded image before embedding and reject/crop or replace any branded image.
-  3. **Increase Image Coverage Across Topics & Q&A Answers:** Include relevant real diagrams in **every major topic** AND inside **MSBTE Q&A answers** (especially 4-Mark and 6-Mark `Draw and Explain`, `Describe`, and `Explain` questions) whenever a diagram helps the student understand or reproduce the answer in exams.
+- **Mandatory Real, Clean, Unbranded Internet Images ONLY (`![caption](path)`):**
+  1. **NO AI-generated or synthetic ```` ```diagram ```` blocks in final notes:** Always search the internet / browser / Wikimedia Commons / open-license textbook & engineering repositories to find **authentic, crisp, real-world diagrams, flowcharts, schematics, and photos** for every diagram-worthy topic.
+  2. **Strict No-Watermark, No-Logo & No-Brand-Name Policy:** NEVER use any image that contains a website watermark, stock-photo overlay, channel/brand logo, or publisher name. Inspect every downloaded image visually before embedding; crop out old textbook figure captions or reject and replace any branded image.
+  3. **High Diagram Quantity (Topic-by-Topic + Inside Q&A Answers):** Include diagrams wherever a topic, subtopic, flowchart, or **MSBTE 4-Mark / 6-Mark Q&A answer** benefits visually—never omit a diagram in an exam answer that requires a sketch/flowchart.
   4. **Download & Embed Locally:** Save verified clean images into `input/assets/<course_slug>/` (PNG/JPG/SVG) and embed them directly in Markdown using `![Figure X.Y: Clear Academic Caption](input/assets/<course_slug>/diagram_name.png)`.
-- Always include a clear `Figure X.Y:` caption and an explanation of components and flow alongside every diagram.
+- Always include a clear academic caption and component/flow explanation alongside every diagram.
 
 ### 5. Branch & Subject Playbooks (All Engineering Branches)
 Automatically adapt structure, diagrams, tables, and numericals based on `--branch` and `--subject`:
@@ -77,8 +77,9 @@ Automatically adapt structure, diagrams, tables, and numericals based on `--bran
 - **`CE / CR` (Civil):** Theory/Verified IS Code + `soil_phase` / `rcc_section` / `sfd_bmd` / `cpm_pert` + ```` ```survey-table ```` (with Arithmetic Check) / BBS table.
 - **`CH / BSC / EGG / MAN` (Chemical & Sciences):** Balanced reactions (`\xrightarrow`, `\rightleftharpoons`) + `pfd` / `cycle` / `optics_ray` + Material Balance / BEP / Projections.
 
-### 6. Syllabus & Collected PYQ Verification (`syllabus_pyq_verifier`)
-- When syllabus or collected PYQ files exist (`input/syllabus/`, `input/pyqs/`), pass `--syllabus <path>` and `--pyqs <path>` to `scripts/main.py generate`.
+### 6. Syllabus & Collected PYQ Frequency Analysis (`syllabus_pyq_verifier`)
+- When syllabus or collected PYQ files exist (`input/syllabus/`, `input/pyqs/`, or `d:\ALL DIPLOMA MSBTE\...\Previous Year\`), ALWAYS extract and inspect all previous year question papers first and pass `--syllabus <path>` and `--pyqs <path>` to `scripts/main.py generate`.
+- **PYQ-Frequency Driven Depth & IMP Marking:** Count which topics and question styles appear repeatedly in MSBTE PYQs. Flag high-frequency PYQ topics as high-importance (`[IMP — Asked in MSBTE PYQ]`) and expand them with maximum conceptual depth, solved examples, comparison tables, and exam-ready diagrams both in the main topic section and inside the Q&A answers.
 - Verify 100% syllabus topic/TLO coverage and exact `[Marks | PYQ Session]` alignment without ever fabricating exam frequency or official marking schemes.
 
 ### 7. Weightage-Driven & Topic-Importance Content Depth (`content_depth_engine` — 2x Standard)

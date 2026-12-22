@@ -1,0 +1,411 @@
+=== CO_MIC_SEM4_S_314321_2025.pdf ===
+P.T.O.
+  Instructions –	
+(1)	 All Questions are Compulsory.
+	
+(2)	 Illustrate your answers with neat sketches wherever 
+necessary.
+	
+(3)	 Figures to the right indicate full marks.
+	
+(4)	 Assume suitable data, if necessary.
+	
+(5)	 Mobile Phone, Pager and any other Electronic  
+Communication devices are not permissible in 
+Examination Hall.
+Marks
+1.	
+	 Attempt any FIVE of the following :	
+10
+a)	 List any four salient features of 8086 microprocessor.
+b)	 State the function of Assembler directives.
+c)	 List addressing mode of 8086 microprocessor (Any four).
+d)	 Describe the model of assembly language programming.
+e)	 Define procedure and write its syntax.
+f)	
+State the function of following pins of 8086 microprocessor. :-
+	
+i)	
+M / IO
+	
+ii)	
+MN / MX
+g)	 Write an ALP to add two 8 bit numbers.
+2.	
+	 Attempt any THREE of the following :	
+12
+a)	 Explain the concept of memory segmentation with neat diagram.
+b)	 Explain program development steps of 8086 microprocessor.
+c)	 Explain any four logical instruction of 8086 microprocessor.
+d)	 Write an ALP to add two 8 bit BCD numbers.
+314321
+Seat No.
+24225
+3 Hours / 70 Marks
+
+314321	
+[ 2 ]
+Marks
+3.	
+	 Attempt any THREE of the following :	
+12
+a)	 Explain the concept of pipelining of 8086 microprocessor with
+neat diagram.
+b)	 Write an ALP for sum of series of five 8 bit numbers.
+c)	 Write an ALP to find largest number in array of 5 elements.
+d)	 Compare procedure and Macro (four points)
+4.	
+	 Attempt any THREE of the following :	
+12
+a)	 Differentiate between minimum and maximum mode of 8086. 
+(four points)
+b)	 Write an ALP for multiplication of two 8 bit signed numbers.
+c)	 Write an ALP to perform block transfer of 10 numbers.
+d)	 Describe re-entrant and recursive procedure with example.
+e)	 Explain Macro with suitable example.
+5.	
+	 Attempt any TWO of the following :	
+12
+a)	 Define logical and effective address. Describe physical address 
+generation in 8086 microprocessor. If CS = 2135 H and 
+IP = 3478H then calculate physical address.
+b)	 Explain following assembler directives :-
+	
+i)	
+DB
+	
+ii)	
+DD
+	
+iii)	
+DUP
+	
+iv)	
+EQU
+	
+v)	
+END
+	
+vi)	
+SEGMENT
+
+314321	
+[ 3 ]
+Marks
+c)	 Write assembly language instruction of 8086 microprocessor to :-
+	
+i)	
+Multiply AL by 05H
+	
+ii)	
+Move 1234H in DS register
+	
+iii)	
+Add AX with BX
+	
+iv)	
+Signed division of AX by BL
+	
+v)	
+Rotate the contents of AX towards left by 4 bits 
+through carry.
+	
+vi)	
+Load SP register with FFOOH.
+6.	
+	 Attempt any TWO of the following :	
+12
+a)	 Explain DAA and CMP instruction of 8086.
+b)	 Identify addressing modes for the following instructions :-
+	
+i)	
+Mov Al, 46H
+	
+ii)	
+Mov BX, [1234H]
+	
+iii)	
+ADD AX, BX
+	
+iv)	
+Mov AL, [SI]
+	
+v)	
+ADD AL, [BX] [SI]
+	
+vi)	
+Mov AX, 60H [BX] [SI]
+c)	 Write an ALP for Z = (P + Q) * (R + S) using macro.
+
+=== CO_MIC_SEM4_W_314321_2025.pdf ===
+P.T.O.
+ Instructions – 
+(1) All Questions are Compulsory.
+ 
+(2) Answer each next main Question on a new page.
+ 
+(3) Illustrate your answers with neat sketches wherever 
+necessary.
+ 
+(4) Figures to the right indicate full marks.
+ 
+(5) Assume suitable data, if necessary.
+ 
+(6) Mobile Phone, Pager and any other Electronic  
+Communication devices are not permissible in 
+Examination Hall.
+Marks
+1. 
+ Attempt any FIVE of the following : 
+10
+a) List any four features of 8086 microprocessor.
+b) List the program development steps.
+c) State the use of STC and CMC instruction of 8086.
+d) Write an ALP to add two 8-bit numbers.
+e) Define procedure and write it’s syntax.
+f) 
+Define Stack Pointer (SP) and Base Pointer (BP) registers  
+of 8086.
+g) Compare MUL and IMUL instructions of 8086. (Two points)
+314321
+Seat No.
+12526
+3 Hours / 70 Marks
+
+314321 
+[ 2 ]
+Marks
+2. 
+ Attempt any THREE of the following : 
+12
+a) Explain memory segmentation in 8086 and list it’s advantages.
+b) Explain assembly language program development tools.
+c) Explain with example any four logical instruction of 8086.
+d) Write an ALP to count number of 1's in 16-bit number.
+3. 
+ Attempt any THREE of the following : 
+12
+a) Draw and explain the flag register of 8086.
+b) Write an ALP to find length of string.
+c) Write an ALP to subtract two BCD numbers.
+d) Write an assembly language program to solve P = X2 + Y2 
+using procedure. (X and Y are 8-bit numbers)
+4. 
+ Attempt any THREE of the following : 
+12
+a) Draw the functional block diagram of 8086 with all labels.
+b) Write an ALP to check whether a given 8-bit number is odd  
+or even.
+c) Write an ALP to check whether a given 8-bit number is  
+positive or negative.
+d) Explain Re-Entrant and Recursive procedure with diagram.
+e) Compare procedure and macros. (Four points)
+5. 
+ Attempt any TWO of the following : 
+12
+a) Define Logical and effective address. Describe how 20-bit  
+physical address is generated in 8086. If CS = 15 ACH and  
+IP = 8 B21H. Calculate the physical address.
+b) Explain use of assembler directives :
+ 
+i) 
+EQU
+ 
+ii) 
+DB
+ 
+iii) 
+DW
+ 
+iv) 
+EVEN
+ 
+v) 
+SEGMENT
+ 
+vi) 
+ENDS
+
+314321 
+[ 3 ]
+Marks
+c) Write an appropriate 8086 instruction to perform following 
+operation:
+ 
+i) 
+Rotate the contents of BX register towards right by 2 bits.
+ 
+ii) 
+Rotate the contents of AX register towards left by 4 bits.
+ 
+iii) 
+Move 3000H in BX register.
+ 
+iv) 
+Compare AX with CX.
+ 
+v) 
+Increment the content of DX by 1.
+ 
+vi) 
+Signed division of BL and AL.
+6. 
+ Attempt any TWO of the following : 
+12
+a) Explain any six addressing modes of 8086 with suitable  
+example.
+b) Explain any four string instructions of 8086 with suitable  
+example.
+c) Write an ALP to reverse a string. Also draw flowchart  
+for same.
+
+=== CO_MIC_SEM4_S_314321_2026.pdf ===
+P.T.O.
+ Instructions – 
+(1) All Questions are Compulsory.
+ 
+(2) Answer each next main Question on a new page.
+ 
+(3) Illustrate your answers with neat sketches wherever 
+necessary.
+ 
+(4) Figures to the right indicate full marks.
+ 
+(5) Assume suitable data, if necessary.
+ 
+(6) Use of Non-programmable Electronic Pocket 
+Calculator is permissible.
+ 
+(7) Mobile Phone, Pager and any other Electronic  
+Communication devices are not permissible in 
+Examination Hall.
+Marks
+1. 
+ Attempt any FIVE of the following : 
+10
+a) List any four features of 8086 microprocessor.
+b) Enlist program development steps of writing the program.
+c) List different group of instructions in instruction set of 8086.
+d) Describe symbol, variable and constant in 8086.
+e) Define procedure and write it's syntax.
+f) 
+State functions of 
+ 
+i) 
+MN/MX
+ 
+ii) 
+ALE pins of 8086
+g) Write ALP for addition of two 8-bit numbers.
+314321
+Seat No.
+25226
+3 Hours / 70 Marks
+
+314321 
+[ 2 ]
+Marks
+2. 
+ Attempt any THREE of the following : 
+12
+a) Explain physical address generation process with example.
+b) Explain Assembly Language program development tools.
+c) Explain any four FLAG manipulation instructions.
+d) Write ALP to subtract two 8-bit signed numbers.
+3. 
+ Attempt any THREE of the following : 
+12
+a) Explain Recursive and re-entrant procedure.
+b) Write ALP to test 8-bit number is positive or negative.
+c) Write ALP to find smallest number from array of 10 numbers.
+d) Compare NEAR and FAR call. (any four points)
+4. 
+ Attempt any THREE of the following : 
+12
+a) State functions of following pins of 8086.
+ 
+i) 
+READY
+ 
+ii) 
+WR
+ 
+iii) 
+DT/R
+ 
+iv) 
+DEN
+b) Write ALP for division of two 8-bit unsigned numbers.
+c) Write ALP for sort and array of 10 numbers in Ascending order.
+d) Define MACRO with example.
+e) Write ALP to perform block transfer of 10 numbers.
+5. 
+ Attempt any TWO of the following : 
+12
+a) Explain concept of memory segmentation in detail.
+b) Explain the following directives
+ 
+i) 
+PROC
+ 
+ii) 
+INCLUDE
+ 
+iii) 
+MACRO
+ 
+iv) 
+SEGMENT
+ 
+v) 
+EQU
+ 
+vi) 
+DUP
+
+314321 
+[ 3 ]
+Marks
+c) Write assembly language instruction for the following
+ 
+i) 
+Multiply AL by BL
+ 
+ii) 
+MOV 1200 H in CS
+ 
+iii) 
+Add BX with AX
+ 
+iv) 
+Multiply AX by BL with sign number
+ 
+v) 
+Rotate left by 4 bit through carry AX register
+ 
+vi) 
+Load BP with 0100 H
+6. 
+ Attempt any TWO of the following : 
+12
+a) List and explain string instructions of 8086.
+b) Identify addressing modes for following instructions
+ 
+i) 
+MOV AL, 50 H
+ 
+ii) 
+MOV AX, [1234 H]
+ 
+iii) 
+SUB AX, BX
+ 
+iv) 
+MOV AL, BL
+ 
+v) 
+ADD AL, [BX] [SI]
+ 
+vi) 
+NOP
+c) Write ALP to reverse a string. Also draw flowchart for same.

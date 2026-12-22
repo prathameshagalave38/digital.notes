@@ -1,0 +1,311 @@
+=== CO_JPR_SEM4_S_314317_2025.pdf ===
+P.T.O.
+  Instructions –	
+(1)	 All Questions are Compulsory.
+	
+(2)	 Answer each next main Question on a new page.
+	
+(3)	 Illustrate your answers with neat sketches wherever 
+necessary.
+	
+(4)	 Figures to the right indicate full marks.
+	
+(5)	 Assume suitable data, if necessary.
+	
+(6)	 Mobile Phone, Pager and any other Electronic  
+Communication devices are not permissible in 
+Examination Hall.
+Marks
+1.	
+	 Attempt any FIVE of the following :	
+10
+a)	 List any four features of Java.
+b)	 Define static import. Give its syntax.
+c)	 Define exceptions. List its type.
+d)	 Define type casting. List its types.
+e)	 Write any two differences between Awt and Swing.
+f)	
+Define proxy server, reserved socket.
+g)	 Write any four methods of statement.
+314317
+Seat No.
+24225
+3 Hours / 70 Marks
+
+314317	
+[ 2 ]
+Marks
+2.	
+	 Attempt any THREE of the following :	
+12
+a)	 Write a program to accept age from user and throw an 
+exception if age is less than 18.
+b)	 Explain garbage collection in Java.
+c)	 Write a program to use Label, TextField and Button to create 
+login form. When user clicks the button, login successful/
+unsuccessful message should be displayed.
+d)	 Differentiate between TCP and UDP.
+3.	
+	 Attempt any THREE of the following :	
+12
+a)	 Explain constructor with its types. Give example.
+b)	 Write a program to create two threads. Thread A should print 
+even numbers from 1 to 50 and thread B should print odd 
+numbers from 1 to 50. Each thread should relinquish control 
+to the other frequently.
+c)	 Explain final with respect to inheritance. Describe how final 
+method is different from abstract method.
+d)	 Write a program to list five states using JcomboBox. Display 
+selected item in JTextfield.
+4.	
+	 Attempt any THREE of the following :	
+12
+a)	 Write a program to use JTextField, JLabel and JButton to add 
+two numbers and display the output. Use Gridlayout.
+b)	 Define package. Explain how to create and access user defined 
+package in java.
+c)	 Write a program to read and display content from the url 
+“http://www.google.com”
+d)	 Explain the different types of JDBC drivers.
+e)	 Write a program to use keylistener to display characters 
+entered by user.
+
+314317	
+[ 3 ]
+Marks
+5.	
+	 Attempt any TWO of the following :	
+12
+a)	 Write a program to display the list of employees of deptno 
+10 from the table employee (eno, ename, salary, deptno). 
+Use prepared statement.
+b)	 Write a program to implement the following :
+i)	
+Create vector and add 2 Integer, 2 Double and 1 Float 
+objects. 
+ii)	
+Add string object to 3rd position.
+iii)	
+Remove element specified by user.
+iv)	
+Display all elements in vector.
+v)	
+Remove all elements from vector.
+vi)	
+Display capacity of vector.
+c)	 Explain the life cycle of Thread.
+6.	
+	 Attempt any TWO of the following :	
+12
+a)	 Write a program to implement the following Fig. No. 1
+Interface Exam
+Sports_wt = 20
+class student
+rollNo, name,
+mark1, mark2, mark3
+Class Result
+calPercentage(  )
+display(  )
+Fig. No. 1
+b)	 Write a program to display folder structure of computer 
+using JTree.
+c)	 Write a program to implement the following using serversocket 
+and socket.
+i)	
+Client should send a number to server.
+ii)	
+Server should check if the number is even or odd and 
+send response to client.
+iii)	
+Client displays output.
+
+=== CO_JPR_SEM4_W_314317_2025.pdf ===
+P.T.O.
+ Instructions – 
+(1) All Questions are Compulsory.
+ 
+(2) Answer each next main Question on a new page.
+ 
+(3) Illustrate your answer with neat sketches wherever 
+necessary.
+ 
+(4) Figures to the right indicate full marks.
+ 
+(5) Assume suitable data, if necessary.
+ 
+(6) Mobile Phone, Pager and any other Electronic 
+Communication devices are not permissible in 
+Examination Hall.
+Marks
+1. 
+ Attempt any FIVE of the following: 
+10
+a) State two uses of super keyword.
+b) Differentiate between statement and prepared statement. (Any 
+two points)
+c) Define event and listener.
+d) Write any two static methods of InetAddress class with its 
+syntax and use.
+e) Differentiate between Vector and array. (Any two points)
+f) 
+Define Synchronization with respect to thread.
+g) List any four features of Java.
+314317
+Seat No.
+12526
+3 Hours / 70 Marks
+
+314317 
+[ 2 ]
+Marks
+2. 
+ Attempt any THREE of the following: 
+12
+a) Define type casting. Explain its types with example.
+b) Describe life cycle of thread with neat diagram.
+c) Write a program to display the protocol, host, port and file of 
+URL (Accept URL from user).
+d) Differentiate between AWT and swing (Any four points).
+3. 
+ Attempt any THREE of the following: 
+12
+a) Explain garbage collection concept in Java.
+b) Describe creating a thread by extending ‘Thread’ class with 
+one example.
+c) Explain process to create and access user defined package in 
+Java with example.
+d) Write a program to demonstrate the use of Grid layout.
+4. 
+ Attempt any THREE of the following: 
+12
+a) Explain uses of ‘Final’ keyword with example. (Any two points)
+b) Write a program to list the empno, ename and salary of five 
+employees using J Table.
+c) Write a program using URL and URL connection class to 
+retrieve the date content type, content of any entered URL.
+d) Write a program to change the background colour of applet to 
+red when user clicks the ‘Change color’ button.
+e) Explain JDBC three tier architecture.
+
+314317 
+[ 3 ]
+Marks
+5. 
+ Attempt any TWO of the following: 
+12
+a) Write a program to display the details of all students having 
+percentage greater than 75 (use prepared statement) Consider 
+the details :
+ 
+Student (rollno, sname, branchcode, perc)
+b) Write a program to implement the following :–
+i) 
+Accept string from user.
+ii) 
+Display position of “is” in the string.
+iii) 
+Display substring from position 4 to 9.
+iv) 
+Display character at the position 5.
+v) 
+Display the string in upper case.
+vi) 
+Reverse the string and sdisplay it.
+c) Write a program to throw “NomatchException”, if the string 
+entered by the user is not “India”.
+6. 
+ Attempt any TWO of the following: 
+12
+a) Write a program to demonstrate use of interface.
+b) Write a program to accept two numbers in Textfield and 
+display their product in a third Textfield when the user checks 
+“Multiply” button.
+c) Write a program using UDP communication for Login 
+Authentication.
+
+=== CO_JPR_SEM4_S_314317_2026.pdf ===
+P.T.O.
+ Instructions – 
+(1) All Questions are Compulsory.
+ 
+(2) Answer each next main Question on a new page.
+ 
+(3) Illustrate your answers with neat sketches wherever 
+necessary.
+ 
+(4) Figures to the right indicate full marks.
+ 
+(5) Assume suitable data, if necessary.
+ 
+(6) Use of Non-programmable Electronic Pocket 
+Calculator is permissible.
+ 
+(7) Mobile Phone, Pager and any other Electronic  
+Communication devices are not permissible in 
+Examination Hall.
+Marks
+1. 
+ Attempt any FIVE of the following : 
+10
+a) List features of Java Programming.
+b) State JDBC and ODBC.
+c) Define exception in Java.
+d) Define class and object, with an example.
+e) List the different types of JDBC drivers.
+f) 
+List and explain any two types of Java packages.
+g) State types of errors.
+314317
+Seat No.
+25226
+3 Hours / 70 Marks
+
+314317 
+[ 2 ]
+Marks
+2. 
+ Attempt any THREE of the following : 
+12
+a) Explain data types in Java with examples
+b) Explain method overriding with suitable example.
+c) Explain try, catch, and finally blocks with example.
+d) Write a program to create a Frame with a Button and handle 
+button click event. 
+3. 
+ Attempt any THREE of the following : 
+12
+a) Explain any four methods of URLConnection with example.
+b) Describe inheritance in Java with simple diagram.
+c) Describe the different thread states with diagrams.
+d) Define layout managers in Java AWT. List and briefly explain  
+any two. 
+4. 
+ Attempt any THREE of the following : 
+12
+a) Write a simple program for a TCP client-server communication.
+b) What are custom exceptions? Write a simple custom exception 
+class.
+c) Explain the concept of event-driven programming with an  
+example.
+d) Write a JDBC program to fetch data from a database.
+e) Describe the concept of variables and constants in Java. 
+
+314317 
+[ 3 ]
+Marks
+5. 
+ Attempt any TWO of the following : 
+12
+a) Write a sample program to demonstrate the use of operators in 
+Java.
+b) Write a Swing program to show a simple J Frame with  
+J Combobox.
+c) Explain JDBC Architecture with diagram. 
+6. 
+ Attempt any TWO of the following : 
+12
+a) Write a program to demonstrate the creation of a package and  
+its usage.
+b) Write a program to create JFrame that includes JTable.
+c) Write a program to demonstrate the use of InetAddressing  
+class in Java.

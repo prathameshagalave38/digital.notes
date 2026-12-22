@@ -149,14 +149,6 @@ def structure_markdown_to_document(content: str, metadata: DocumentMetadata) -> 
                 blocks.append(ContentBlock(block_type="section_heading", text=h_txt))
             i += 1
             continue
-        if stripped.startswith("#### "):
-            blocks.append(ContentBlock(block_type="sub_subheading", text=stripped[5:].strip()))
-            i += 1
-            continue
-        if stripped.startswith("##### "):
-            blocks.append(ContentBlock(block_type="minor_label", text=stripped[6:].strip()))
-            i += 1
-            continue
         if stripped.startswith("### "):
             sub_txt = stripped[4:].strip()
             qa_info = parse_msbte_question_heading(sub_txt)
@@ -172,6 +164,11 @@ def structure_markdown_to_document(content: str, metadata: DocumentMetadata) -> 
                 )
             else:
                 blocks.append(ContentBlock(block_type="subheading", text=sub_txt))
+            i += 1
+            continue
+        m_h4 = re.match(r"^#{4,6}\s+(.+)$", stripped)
+        if m_h4:
+            blocks.append(ContentBlock(block_type="minor_heading", text=m_h4.group(1).strip()))
             i += 1
             continue
 

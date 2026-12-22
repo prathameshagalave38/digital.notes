@@ -54,10 +54,8 @@ def compose_blocks(
             rendered.append(f'<h2 class="section-heading">{_fmt(blk.text)}</h2>')
         elif bt == "subheading":
             rendered.append(f'<h3 class="subheading">{_fmt(blk.text)}</h3>')
-        elif bt == "sub_subheading":
-            rendered.append(f'<h4 class="sub-subheading">{_fmt(blk.text)}</h4>')
-        elif bt == "minor_label":
-            rendered.append(f'<h5 class="minor-label">{_fmt(blk.text)}</h5>')
+        elif bt == "minor_heading":
+            rendered.append(f'<h4 class="minor-heading">{_fmt(blk.text)}</h4>')
         elif bt == "paragraph":
             rendered.append(f"<p>{_fmt(blk.text)}</p>")
         elif bt == "bullet_list":

@@ -17,6 +17,7 @@ from typing import Any, Dict, List
 
 _INTERNAL_LABEL_RE = re.compile(r"\b(?:2x\s*tier|tier\s*[123]\s*bank|2x\s*comprehensive\s*bank)\b", re.I)
 _RAW_LATEX_LEAK_RE = re.compile(r"\\(?:frac|implies|neq|deg|begin\{[a-z]+\})")
+_RAW_MD_HEADING_RE = re.compile(r"(?:^|\n)#{1,6}\s+")
 
 
 def run_msbte_compliance_audit(
@@ -89,6 +90,7 @@ def run_msbte_compliance_audit(
     # 4. Clean Presentation & Anti-Leakage Check (15 pts)
     leaked_labels: List[str] = []
     leaked_latex: List[str] = []
+    leaked_md_hashes: List[str] = []
     for blk in getattr(doc, "sections", []):
         txt = getattr(blk, "text", "") or ""
         bt = getattr(blk, "block_type", "")
@@ -100,6 +102,8 @@ def run_msbte_compliance_audit(
             stripped = re.sub(r"\$\$.*?\$\$|\$[^$\n]+?\$", " ", combined, flags=re.S)
             if _RAW_LATEX_LEAK_RE.search(stripped):
                 leaked_latex.append(combined[:60])
+            if _RAW_MD_HEADING_RE.search(combined):
+                leaked_md_hashes.append(combined[:60])
 
     pres_pts = 15
     pres_notes: List[str] = []
@@ -111,6 +115,10 @@ def run_msbte_compliance_audit(
         pres_pts -= 7
         pres_notes.append(f"Potential raw LaTeX found outside math blocks: {len(leaked_latex)} instance(s)")
         action_items.append("Wrap all LaTeX expressions in $...$ or ```formula blocks.")
+    if leaked_md_hashes:
+        pres_pts -= 7
+        pres_notes.append(f"Raw Markdown heading hashes (#) leaked in body text: {len(leaked_md_hashes)} instance(s)")
+        action_items.append("Ensure ####/##### headings are parsed as minor_heading instead of raw # text.")
     pres_pts = max(0, pres_pts)
     checks["clean_presentation"] = {"score": pres_pts, "max": 15, "notes": pres_notes}
 

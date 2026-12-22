@@ -75,8 +75,7 @@ class ContentBlock(BaseModel):
     block_type: Literal[
         "section_heading",
         "subheading",
-        "sub_subheading",
-        "minor_label",
+        "minor_heading",
         "paragraph",
         "bullet_list",
         "numbered_list",

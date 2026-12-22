@@ -1,0 +1,427 @@
+=== CO_DCN_SEM4_S_314318_2025.pdf ===
+P.T.O.
+  Instructions –	
+(1)	 All Questions are Compulsory.
+	
+(2)	 Answer each next main Question on a new page.
+	
+(3)	 Illustrate your answers with neat sketches wherever 
+necessary.
+	
+(4)	 Figures to the right indicate full marks.
+	
+(5)	 Assume suitable data, if necessary.
+	
+(6)	 Mobile Phone, Pager and any other Electronic  
+Communication devices are not permissible in 
+Examination Hall.
+Marks
+1.	
+	 Attempt any FIVE of the following :	
+10
+a)	 Enlist four basic characteristics for efficient data communication 
+system.
+b)	 The bit rate of a signal is 2000. If each signal element carries 
+five bits. What is the baud rate?
+c)	 State four disadvantages of line of sight Transmission (LOS) 
+with respect to Data Communication.
+d)	 Define Forward Error Correction (FEC) Technique with neat 
+labelled diagram/sketch.
+e)	 Draw the neat sketch with labels layered Architecture of seven 
+layers of OSI/ISO reference model for Data communication.
+f)	
+Enlist four key FTP standardized commands to facilitate 
+communication between client and server.
+g)	 State four requirements of Network computing Model to share 
+resources and information.
+314318
+Seat No.
+24225
+3 Hours / 70 Marks
+
+314318	
+[ 2 ]
+Marks
+2.	
+	 Attempt any THREE of the following :	
+12
+a)	 Give difference between Analog Signal and Digital Signal 
+with respect to terms.
+	
+i)	
+Representation/Diagram
+	
+ii)	
+Bandwidth
+	
+iii)	
+Data Storage
+	
+iv)	
+Application/uses
+b)	 Draw and explain bluetooth architecture of piconet.
+c)	 Explain the working of ppp (point to point) protocol.
+d)	 State the functions of Internet Protocol (IP) considering below 
+mention functions.
+	
+i)	
+Logical Addressing
+	
+ii)	
+Packet Routing
+	
+iii)	
+Fragmentation
+	
+iv)	
+Decapsulation
+3.	
+	 Attempt any THREE of the following :	
+12
+a)	 Explain the terms related to Bandwidth in Data communication 
+and networking.
+	
+i)	
+Amplitude with diagram and units used to measure 
+amplitude.
+	
+ii)	
+Frequency with diagram and units used to measure 
+frequency.
+	
+iii)	
+Wavelength with diagram and formula used to calculate 
+wavelength.
+	
+iv)	
+Phase with diagram and units used to measure phase.
+b)	 Explain the Richard W. Hamming Error detection code for 
+Error present in the received data and Error correction code 
+for the Error present in the received data.
+
+314318	
+[ 3 ]
+Marks
+c)	 Explain three server methods of Dynamic Host Configuration 
+Protocol (DHCP) of TCP/IP network model for allocating IP – 
+addresses.
+State two features of DHCP (Dynamic Host Configuration 
+Protocol).
+d)	 Explain the following methods of switches for OSI network 
+model
+	
+i)	
+store – and – forward switching
+	
+ii)	
+cut – through switching
+4.	
+	 Attempt any THREE of the following :	
+12
+a)	 Explain Full Duplex Communication Mode with neat labelled 
+diagram for Data Communication.
+	
+State two advantages of Full Duplex Communication.
+	
+State two disadvantages of Full Duplex Communication.
+b)	 Explain the working of satellite communication system in detail 
+with signal uplink and signal downlink along with neat labelled 
+diagram.
+c)	 Explain two types of Error in Data transmission with example.
+	
+i)	
+Single – bit Error
+	
+ii)	
+Burst Error
+d)	 Explain the structure of IPV6 Address in detail.
+e)	 Explain two functions of following layer of OSI/ISO Model 
+used for 
+	
+i)	
+Session layer
+	
+ii)	
+Presentation layer
+P.T.O.
+
+314318	
+[ 4 ]
+Marks
+5.	
+	 Attempt any TWO of the following :	
+12
+a)	 Explain the following types of network with neat label diagram.
+	
+i)	
+LAN
+	
+ii)	
+MAN
+	
+iii)	
+WAN
+b)	 Explain three phases of connection oriented packet switching 
+with neat labelled sketch.
+	
+State two advantages of packet switching.
+	
+State two disadvantages of packet switching.
+c)	 Explain the working of TCP and UDP protocol in the TCP/IP 
+network model with neat labelled diagram.
+	
+State any two advantages of TCP and UDP protocol.
+6.	
+	 Attempt any TWO of the following :	
+12
+a)	 Define Time Division Multiplexing (TPM) Explain two types 
+of Time Division Multiplexing with neat sketch.
+State two applications of TDM.
+b)	 Explain three types of ARQ (Automatic Repeat Request) error 
+correction technique for data transmission with neat sketch.
+c)	 State difference between
+Peer – to – peer computing model and client – server 
+computing model considering below functions (any six)
+	
+i)	
+Type of computing model
+	
+ii)	
+Type of service
+	
+iii)	
+Resource sharing
+	
+iv)	
+Security
+	
+v)	
+Performance
+	
+vi)	
+Reliable
+	
+vii)	 Communication type
+
+=== CO_DCN_SEM4_W_314318_2025.pdf ===
+P.T.O.
+  Instructions –	
+(1)	 All Questions are Compulsory.
+	
+(2)	 Illustrate your answers with neat sketches wherever 
+necessary.
+	
+(3)	 Figures to the right indicate full marks.
+	
+(4)	 Assume suitable data, if necessary.
+	
+(5)	 Mobile Phone, Pager and any other Electronic  
+Communication devices are not permissible in 
+Examination Hall.
+Marks
+1.	
+	 Attempt any FIVE of the following :	
+10
+a)	 Define computer network and state its types.
+b)	 Define bit rate and baud rate.
+c)	 State any two types of unguided media.
+d)	 List different types of errors.
+e)	 List IEEE 802. X standards for networks. (Any four)
+f)	
+List any four network connecting devices.
+g)	 List classes of IP addresses.
+2.	
+	 Attempt any THREE of the following :	
+12
+a)	 Explain different components of data communication with 
+diagram.
+b)	 Draw neat sketch of twisted pair cable and state its types.
+c)	 Compare IPv4 and IPv6. (Any four points)
+d)	 Draw and explain OSI model.
+314318
+Seat No.
+12526
+3 Hours / 70 Marks
+
+314318	
+[ 2 ]
+Marks
+3.	
+	 Attempt any THREE of the following :	
+12
+a)	 Compare OSI and TCP/IP model. (Any four points)
+b)	 Describe modes of communication.
+c)	 Explain –
+	
+i)	
+STAR topology
+	
+ii)	
+Ring topology with suitable diagram.
+d)	 List protocols related to all layers of OSI model.
+4.	
+	 Attempt any THREE of the following :	
+12
+a)	 Explain satelite communication with neat sketch.
+b)	 Compare analog signal and digital signal. (Any four points)
+c)	 Explain CRC with suitable example.
+d)	 Differentiate between TCP and UDP. (Any four points)
+e)	 Explain networking devices –
+	
+i)	
+HUB
+	
+ii)	
+Switch w.r.t layer, port, device type, speed	
+5.	
+	 Attempt any TWO of the following :	
+12
+a)	 Explain multiplexing techniques.
+b)	 Explain wireless LAN 802.11 architecture.
+c)	 Compare between LAN, WAN and MAN (Any six points each)
+6.	
+	 Attempt any TWO of the following :	
+12
+a)	 Explain packet switching and circuit switching network with 
+diagram.
+b)	 Describe Bluetooth architecture technology.
+c)	 Explain masking, subnetting and supernetting with example.
+
+=== CO_DCN_SEM4_S_314318_2026.pdf ===
+P.T.O.
+ Instructions – 
+(1) All Questions are Compulsory.
+ 
+(2) Answer each next main Question on a new page.
+ 
+(3) Illustrate your answers with neat sketches wherever 
+necessary.
+ 
+(4) Figures to the right indicate full marks.
+ 
+(5) Assume suitable data, if necessary.
+ 
+(6) Mobile Phone, Pager and any other Electronic  
+Communication devices are not permissible in 
+Examination Hall.
+Marks
+1. 
+ Attempt any FIVE of the following : 
+10
+a) List different characteristics of data communication system.  
+(Any two)
+b) Define following terms :
+ 
+i) 
+Protocol
+ 
+ii) 
+Bandwidth
+c) List any four unguided transmission media.
+d) Draw a neat labelled diagram of co-axial cable.
+e) List any four application layer protocol.
+f) 
+Name the layer which is associated with transmission media.
+g) List different types of network connecting devices.
+314318
+Seat No.
+25226
+3 Hours / 70 Marks
+
+314318 
+[ 2 ]
+Marks
+2. 
+ Attempt any THREE of the following : 
+12
+a) Classify the network based on geographical area and transmission 
+technology.
+b) Explain circuit switching network with neat sketch.
+c) Explain LRC with example.
+d) Draw and explain layered architecture of OSI model.
+3. 
+ Attempt any THREE of the following : 
+12
+a) Compare Analog and Digital signals.
+b) Describe the components of data communication with neat  
+diagram.
+c) Explain Bluetooth Architecture.
+d) Describe types of IP address classes.
+4. 
+ Attempt any THREE of the following : 
+12
+a) Explain following modes of data communication :
+ 
+i) 
+Simplex
+ 
+ii) 
+Full-Duplex
+b) Differentiate between LAN and WAN with respect to following 
+parameters :
+ 
+i) 
+Geographical scope
+ 
+ii) 
+Speed
+ 
+iii) 
+Example
+ 
+iv) 
+Cost
+c) Compare 3G and 4G mobile generations on the basis of data 
+speed, technology, standard and services.
+
+314318 
+[ 3 ]
+Marks
+d) Name the protocols used in :
+ 
+i) 
+Data Link Layer
+ 
+ii) 
+Network Layer
+ 
+iii) 
+Transport Layer
+ 
+iv) 
+Presentation Layer
+e) Draw suitable network layout with star topology for a computer  
+lab with 10 hosts and a wireless printer. List all components  
+in the layout.
+5. 
+ Attempt any TWO of the following : 
+12
+a) Explain multiplexing techniques.
+b) Calculate CRC for the frame 11000 and generator polynomial  
+X3 + X + 1 and write the transmitted frame.
+c) Explain ARP, subnetting and supernetting with example.
+6. 
+ Attempt any TWO of the following : 
+12
+a) Write the steps to prepare crossover and straight cable using 
+twisted pair cable.
+b) For the classless address 167.55.21.11/24. Find following :
+ 
+i) 
+Number of address in the block (N)
+ 
+ii) 
+The first address
+ 
+iii) 
+The last address
+c) With suitable diagram explain :
+ 
+i) 
+Star topology
+ 
+ii) 
+Mesh topology
+ 
+iii) 
+Tree topology

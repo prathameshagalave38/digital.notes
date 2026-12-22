@@ -17,9 +17,9 @@ def get_weightage_tier(unit_marks: int) -> Dict[str, Any]:
         return {
             "tier": "Standard (Unspecified Weightage - Ultra-Deep 2x)",
             "unit_marks": 0,
-            "min_words": 3200,
+            "min_words": 3400,
             "min_examples": 6,
-            "min_diagrams": 5,
+            "min_diagrams": 6,
             "min_tables": 4,
             "min_qa_total": 10,
         }
@@ -27,9 +27,9 @@ def get_weightage_tier(unit_marks: int) -> Dict[str, Any]:
         return {
             "tier": "Tier 1: Focused (<= 10 Marks - Ultra-Deep 2x)",
             "unit_marks": unit_marks,
-            "min_words": 3800,
+            "min_words": 4200,
             "min_examples": 8,
-            "min_diagrams": 6,
+            "min_diagrams": 8,
             "min_tables": 4,
             "min_qa_total": 12,
         }
@@ -37,18 +37,18 @@ def get_weightage_tier(unit_marks: int) -> Dict[str, Any]:
         return {
             "tier": "Tier 2: Detailed (11-16 Marks - Ultra-Deep 2x)",
             "unit_marks": unit_marks,
-            "min_words": 6000,
+            "min_words": 6400,
             "min_examples": 12,
-            "min_diagrams": 8,
+            "min_diagrams": 10,
             "min_tables": 6,
             "min_qa_total": 16,
         }
     return {
         "tier": "Tier 3: Deep Comprehensive (>= 17 Marks - Ultra-Deep 2x)",
         "unit_marks": unit_marks,
-        "min_words": 9600,
+        "min_words": 9800,
         "min_examples": 16,
-        "min_diagrams": 10,
+        "min_diagrams": 12,
         "min_tables": 8,
         "min_qa_total": 20,
     }
